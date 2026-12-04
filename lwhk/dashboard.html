@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · LWHK</title>
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./dashboard.html">LWHK</a>
+    <button id="sign-out" class="text-button" type="button">Sign out</button>
+  </header>
+  <main class="dashboard">
+    <p class="eyebrow">Your space</p>
+    <h1>Welcome.</h1>
+    <p class="muted">This is your starting point. Your sections will live here.</p>
+    <section class="section-grid" aria-label="Sections">
+      <article class="section-card"><h2>Her story</h2><p>Background, personality and journey.</p></article>
+      <article class="section-card"><h2>Academia</h2><p>Studies, milestones and achievements.</p></article>
+      <article class="section-card"><h2>Beyond the degree</h2><p>Interests and personal development.</p></article>
+      <article class="section-card"><h2>The future</h2><p>Goals and aspirations.</p></article>
+      <article class="section-card"><h2>Little things</h2><p>Memories and meaningful details.</p></article>
+    </section>
+    <p id="auth-message" class="message" role="status" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./js/auth.js"></script>
+</body>
+</html>
