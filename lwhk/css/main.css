@@ -1,0 +1,38 @@
+:root {
+  color-scheme: dark;
+  --bg: #090b14;
+  --surface: #111522;
+  --surface-hover: #171d2c;
+  --text: #f2eff7;
+  --muted: #a5a4b3;
+  --accent: #c5a1ec;
+  --border: #292d3c;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text); }
+a { color: inherit; text-decoration: none; }
+h1 { margin: 8px 0 12px; font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.1; letter-spacing: -.045em; }
+h2 { margin: 0 0 8px; font-size: 1.08rem; }
+p { line-height: 1.6; }
+.eyebrow { color: var(--accent); font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.muted, .section-card p { color: var(--muted); }
+.entry-page { display: grid; place-items: center; padding: 24px; }
+.entry, .auth { width: min(100%, 440px); padding: 30px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+.button { display: inline-flex; justify-content: center; width: 100%; margin-top: 18px; padding: 13px 18px; border: 0; border-radius: 9px; background: var(--accent); color: #171020; font: inherit; font-weight: 700; cursor: pointer; }
+.button:hover { filter: brightness(1.06); }
+.auth { margin: 8vh auto; }
+.back-link, .text-button { color: var(--muted); }
+form { display: grid; gap: 10px; margin-top: 24px; }
+label { margin-top: 8px; font-size: .9rem; }
+input { width: 100%; padding: 13px; border: 1px solid var(--border); border-radius: 9px; background: #0c101b; color: var(--text); font: inherit; }
+input:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.message { min-height: 1.5em; color: var(--muted); font-size: .9rem; }
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 18px clamp(20px, 5vw, 64px); border-bottom: 1px solid var(--border); }
+.brand { font-weight: 800; letter-spacing: .08em; }
+.text-button { border: 0; background: transparent; font: inherit; cursor: pointer; }
+.dashboard { width: min(1100px, 100%); margin: 0 auto; padding: 48px 24px; }
+.section-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 30px; }
+.section-card { padding: 22px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.section-card p { margin: 0; font-size: .92rem; }
+@media (max-width: 520px) { .entry, .auth { padding: 24px; } .dashboard { padding-top: 32px; } }
